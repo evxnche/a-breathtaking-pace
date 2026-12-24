@@ -6,7 +6,7 @@ On 12 September 1962, John F. Kennedy stood in a stadium in Texas and squeezed f
 
 The pictures and voices are real: 401 photographs, paintings, drawings and objects, clips from 14 films, Kennedy, and NASA's own launch call. Nobody in it was generated. The rest is drawn, and the music played, by the code in `src/`.
 
-The finished film is attached to the [latest release](../../releases/latest): `a-breathtaking-pace.mp4` is the best copy (269 MB) and `a-breathtaking-pace-small.mp4` is easier to send. Both are 1920 × 1080, 30 pictures a second. Watch it in the dark, full screen, loud.
+The finished film is attached to the [latest release](../../releases/latest): `a-breathtaking-pace.mp4` is the best copy (269 MB) and `a-breathtaking-pace-small.mp4` is easier to send (92 MB). Both are 1920 × 1080, 30 pictures a second. Watch it in the dark, full screen, loud.
 
 **It flashes hard and fast, on purpose, and is not safe for people with photosensitive epilepsy.** In 16 of its 120 seconds it goes past the broadcast safety limit (more than three flashes a second over a quarter of the picture): 0:04 to 0:05, 0:15 to 0:24, 0:39 to 0:40, 1:17 to 1:18 and 1:50 to 1:54. At its worst, near 1:52, the whole picture flashes. Put a warning in front of it if you show it to others. The numbers come from `tools/flashes.py`, which is a measurement and not a certified test.
 
