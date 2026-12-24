@@ -1,0 +1,16 @@
+# too big for git: the films are on the releases page, the material stays on the computer that made it
+*.mp4
+material.tar
+stills/
+cut/
+clips/
+clips_small/
+raw/
+audio/
+out/
+logs/
+__pycache__/
+# never share: the key to the rented machine and where it is
+cloud/key*
+cloud/ip.txt
+cloud/where.json
